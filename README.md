@@ -201,7 +201,7 @@ Addr  Binary              Instruction        Result
 
 ## Tools Used
 
-- **Vivado 2024.x** — Synthesis & Simulation
+- **Vivado 2025.2** — Synthesis & Simulation
 - **SystemVerilog** — HDL
 - **GTKWave / Vivado Waveform Viewer** — Verification
 
