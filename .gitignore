@@ -1,0 +1,23 @@
+# Vivado project files
+*.xpr
+*.xsa
+*.bit
+*.ltx
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.srcs/
+*.gen/
+*.log
+*.jou
+*.str
+*.pb
+*.wdb
+*.wcfg
+.Xil/
+
+# OS files
+.DS_Store
+Thumbs.db
